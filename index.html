@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        console.log("Hello, World!");
+        /* 1 */
+        let n = 2, s = 3, b = 1.5; // kg
+        let priceNok = 8000, priceSabzi = 4000, priceBodring = 6000; // so'm/kg
+        console.log("1) Umumiy narh:", n*priceNok + s*priceSabzi + b*priceBodring);
+
+        /* 2 */
+        let A = 10, B = 20;
+        console.log("2) O'rtacha (arifmetik):", (A + B) / 2);
+
+        /* 3 */
+        console.log("3) O'rtacha (geometrik):", Math.sqrt(A * B));
+
+        /* 4 */
+        let side = 5;
+        console.log("4) Kvadrat perimetri:", 4 * side);
+
+        /* 5 */
+        console.log("5) Kvadrat yuzasi:", side * side);
+
+        /* 6 */
+        let a = 4, bb = 6;
+        console.log("6) To'g'rito'rtburchak yuzasi S:", a * bb, "P:", 2 * (a + bb));
+
+        /* 7 */
+        let D = 10, pi = 3.14;
+        console.log("7) Aylaning uzunligi L:", pi * D);
+
+        /* 8 */
+        let cubeA = 3;
+        console.log("8) Kub hajmi:", Math.pow(cubeA,3), "Maydoni (tashqi yuz):", 6 * Math.pow(cubeA,2));
+
+        /* 9 */
+        let pA = 2, pB = 3, pC = 4;
+        console.log("9) Parallipiped hajmi:", pA*pB*pC, "Yuza (to'liq):", 2*(pA*pB + pB*pC + pC*pA));
+
+        /* 10 */
+        let R = 7;
+        console.log("10) Aylana uzunligi L:", 2 * Math.PI * R, "Yuzasi S:", Math.PI * R * R);
+
+        /* 11 */
+        console.log("11) A va B o'rtacha (arifmetik):", (A + B) / 2);
+
+        /* 12 */
+        console.log("12) A va B o'rtacha (geometrik):", Math.sqrt(A * B));
+
+        /* 13 */
+        let C1 = 15, D1 = 4;
+        console.log("13) yig'indi:", C1 + D1, "ayirma:", C1 - D1, "ko'paytma:", C1 * D1, "qoldiq:", C1 % D1);
+
+        /* 14 */
+        let ta = 3, tb = 4; // to'g'ri burchakli deb hisoblaymiz
+        let e = Math.sqrt(ta*ta + tb*tb);
+        console.log("14) 3-tomon e:", e, "Perimetr:", ta + tb + e);
+
+        /* 15 */
+        let S = 78.5; // aylaning yuzi
+        let r = Math.sqrt(S / pi);
+        console.log("15) Diametri D:", 2 * r, "Uzunligi L:", 2 * pi * r);
+
+        /* 16 */
+        let X = -5, Y = 12;
+        console.log("16) Masofa |X-Y|:", Math.abs(X - Y));
+
+        /* 17 */
+        let A1 = 5, B1 = 9;
+        [A1, B1] = [B1, A1];
+        console.log("17) Yangi A:", A1, "Yangi B:", B1);
+
+        /* 18 */
+        let A2 = 1, B2 = 2, C2 = 3;
+        let tmp = A2;
+        A2 = B2;
+        B2 = C2;
+        C2 = tmp;
+        console.log("18) A,B,C yangi:", A2, B2, C2);
+
+        /* 19 */
+        let F = 100;
+        let Selsiy = (F - 32) * 5 / 9;
+        console.log("19) Selsiy:", Selsiy);
+
+        /* 20 */
+        let Xkg = 2, Asom = 10000, Ykg = 5;
+        let unit = Asom / Xkg;
+        console.log("20) 1kg narxi:", unit, "Y kg narxi:", unit * Ykg);
+    </script>
+</body>
+</html>
